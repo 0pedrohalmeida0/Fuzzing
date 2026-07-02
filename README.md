@@ -25,6 +25,7 @@ Bash
 python batata.py
 
 ⚠️ Aviso de Segurança / Security Notice
+
 [PT-BR]
 Esta ferramenta é estritamente educacional e deve ser utilizada apenas em sistemas de sua propriedade ou para os quais você possui autorização expressa de teste. O uso deste software em ambientes de terceiros sem permissão é ilegal.
 
